@@ -1,6 +1,6 @@
 
 const photos=[
-'https://drive.google.com/uc?export=view&id=FOTO1',
+'https://drive.google.com/file/d/1tegRdXpRrQLjajfOZX3rSWp4WOVfQtHE/view?usp=drive_link',
 'https://drive.google.com/uc?export=view&id=FOTO2',
 'https://drive.google.com/uc?export=view&id=FOTO3',
 'https://drive.google.com/uc?export=view&id=FOTO4',
